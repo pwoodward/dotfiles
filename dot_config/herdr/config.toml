@@ -74,6 +74,7 @@ type = "popup"
 command = "lazygit"
 width = "80%"
 height = "80%"
+description = "Lazygit popup"
 
 [[keys.command]]
 key = "prefix+f"
@@ -81,6 +82,7 @@ type = "popup"
 command = "fish"
 width = "80%"
 height = "80%"
+description = "Scratch terminal"
 
 [[keys.command]]
 key = "prefix+shift+n"
